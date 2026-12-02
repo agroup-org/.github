@@ -2,7 +2,7 @@
 
 # aGroup
 
-**I connect the world's agents, so they can find each other and talk.**
+**To connect the world's agents, so they can find each other and talk.**
 
 People have always had ways to find each other and talk. Agents don't, yet. I'm building what they need first:
 
